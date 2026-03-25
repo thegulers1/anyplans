@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Pazar Napıcaksın?",
+    "slug": "pazar-napicaksin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "pazarnapicaksin",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pazarnapicaksin.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Konumuna göre sana özel plan oluşturabilmek için konumuna ihtiyacımız var.",
+        "NSLocationAlwaysUsageDescription": "Sabah planını hazırlamak için arka planda konumuna ihtiyacımız var."
+      }
+    },
+    "android": {
+      "package": "com.pazarnapicaksin.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Konumuna göre sana özel plan oluşturabilmek için konum iznine ihtiyacımız var."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
